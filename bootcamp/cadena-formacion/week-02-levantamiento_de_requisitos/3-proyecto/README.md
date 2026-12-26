@@ -4,6 +4,12 @@
 
 ---
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## ¿Qué es este entregable?
 
 Es la **segunda sección de tu propuesta técnica**. Esta semana documentas los requisitos de tu proyecto real: qué debe hacer el sistema (RF) y cómo debe comportarse (RNF).

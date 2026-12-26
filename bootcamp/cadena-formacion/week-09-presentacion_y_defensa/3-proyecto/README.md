@@ -5,6 +5,12 @@
 
 ---
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Esta es la semana final del bootcamp. El objetivo no es crear algo nuevo — es **ensamblar, pulir y preparar para defender** todo el trabajo realizado durante las 8 semanas anteriores.

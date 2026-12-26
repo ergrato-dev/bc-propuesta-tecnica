@@ -4,6 +4,12 @@
 
 ---
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Descripción
 
 Esta semana construyes la **estimación de costos de tu proyecto real**. Este documento es una de las secciones más importantes de la propuesta técnica: el cliente toma decisiones de inversión basado en él.

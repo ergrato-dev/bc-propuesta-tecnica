@@ -4,6 +4,12 @@
 
 ---
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Descripción
 
 Esta semana darás un paso crucial: definirás **qué SÍ** y **qué NO** entra en la primera versión de tu proyecto real. Tomarás los requisitos que documentaste en la Semana 2 y convertirás esa lista en una declaración de alcance formal.

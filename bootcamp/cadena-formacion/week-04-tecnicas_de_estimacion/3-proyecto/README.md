@@ -1,5 +1,11 @@
 # Semana 4 — Entregable del Proyecto: Estimación de tu Sistema
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🚀 Instrucciones
 
 Esta semana aplicas las técnicas de estimación a **tu proyecto real**. El entregable que produces es la tabla de estimación que luego formarán parte de la sección de alcance y presupuesto de tu propuesta técnica.
